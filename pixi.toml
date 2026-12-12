@@ -28,7 +28,7 @@ pytest-benchmark = "*"
 pyarrow = ">=24"
 
 [feature.tests.tasks]
-tests = { cmd = "pytest", cwd = ".", default-feature = "default" }
+tests = { cmd = "pytest", cwd = ".", default-environment = "default" }
 
 [feature.py312.dependencies]
 python = "3.12.*"
