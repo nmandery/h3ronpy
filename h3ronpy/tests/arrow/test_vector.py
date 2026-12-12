@@ -1,4 +1,3 @@
-import h3.api.numpy_int as h3
 import numpy as np
 import pytest
 import shapely
@@ -13,6 +12,11 @@ from h3ronpy.vector import (
     vertexes_to_wkb_points,
     wkb_to_cells,
 )
+
+pytest.importorskip("shapely")
+pytest.importorskip("h3")
+
+import h3.api.numpy_int as h3
 from shapely import wkb
 from shapely.geometry import Point
 
