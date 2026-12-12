@@ -9,8 +9,8 @@ adheres to `Semantic
 Versioning <https://semver.org/spec/v2.0.0.html>`__.
 
 
-Unreleased
-----------
+0.23.0 - unreleased
+-------------------
 
 - **Breaking**: The minimum supported Python version is now **3.12**. The
   wheels are built against the ``abi3`` stable ABI for Python 3.12 and will
