@@ -7,7 +7,6 @@ description = "Integration of the H3 geospatial grid with the arrow memory model
 license = "MIT"
 keywords = ["geo", "spatial", "h3", "arrow"]
 readme = "README.md"
-homepage = "https://github.com/nmandery/h3ronpy"
 repository = "https://github.com/nmandery/h3ronpy"
 
 [package.metadata.docs.rs]

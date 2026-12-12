@@ -31,3 +31,15 @@ repos:
     rev: 26.5.1
     hooks:
       - id: black-jupyter
+  - repo: https://github.com/zizmorcore/zizmor-pre-commit
+    rev: v1.33.1
+    hooks:
+      - id: zizmor
+  - repo: local
+    hooks:
+      - id: rustfmt
+        name: Rust format
+        entry: cargo fmt --all -- --color always
+        pass_filenames: true
+        types: [file, rust]
+        language: rust
