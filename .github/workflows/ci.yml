@@ -28,6 +28,8 @@ jobs:
       - pre-commit
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: ${{env.PYTHON_VERSION}}
@@ -67,6 +69,8 @@ jobs:
       - linux-x86_64
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: ${{env.PYTHON_VERSION}}
@@ -96,6 +100,8 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: ${{ env.PYTHON_VERSION }}
@@ -132,6 +138,8 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v7.1.0
         with:
           # https://github.com/pypa/cibuildwheel/issues/1410
@@ -174,6 +182,8 @@ jobs:
       - linux-x86_64
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - name: Set up Rust targets
         run: rustup target add aarch64-apple-darwin
       - uses: actions/setup-python@v7.1.0
@@ -205,6 +215,8 @@ jobs:
   #      - pre-commit
   #    steps:
   #      - uses: actions/checkout@v7
+  #        with:
+  #          persist-credentials: false
   #      - name: Build sdist
   #        uses: PyO3/maturin-action@v1
   #        with:
@@ -257,6 +269,8 @@ jobs:
     steps:
       - name: checkout repo
         uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - name: run rustfmt
         run: |
           cargo fmt -- --check
@@ -278,4 +292,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - uses: j178/prek-action@v3.0.0
