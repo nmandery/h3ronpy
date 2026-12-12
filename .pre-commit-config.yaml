@@ -31,6 +31,10 @@ repos:
     rev: 26.5.1
     hooks:
       - id: black-jupyter
+  - repo: https://github.com/zizmorcore/zizmor-pre-commit
+    rev: v1.33.1
+    hooks:
+      - id: zizmor
   - repo: local
     hooks:
       - id: rustfmt
