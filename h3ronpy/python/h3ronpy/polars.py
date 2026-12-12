@@ -55,10 +55,6 @@ class H3Expr:
     ) -> pl.Expr:
         wrapped_func = _wrap(func)
 
-        if hasattr(self._expr, "map"):
-            # polars < 1.0
-            return self._expr.map(wrapped_func)
-
         return self._expr.map_batches(wrapped_func, return_dtype=return_dtype)
 
     def cells_resolution(self) -> pl.Expr:
