@@ -20,7 +20,7 @@ polars = ">=1"
 [feature.arrow.dependencies]
 rasterio = ">=1.4"
 shapely = ">=2.0"
-h3-py = ">=4"
+# h3-py = ">=4"
 
 [feature.tests.dependencies]
 pytest = ">=6"
@@ -61,4 +61,4 @@ default = { features = [
   "dev",
 ] }
 ci-py312 = { features = ["py312", "tests", "arrow", "polars", "pandas"] }
-ci-py315t = { features = ["py315t", "tests", "arrow", "polars", "pandas"] }
+ci-py315 = { features = ["py315", "tests", "arrow", "polars", "pandas"] }
