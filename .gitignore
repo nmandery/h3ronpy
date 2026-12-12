@@ -18,3 +18,6 @@ __pycache__
 /h3ronpy/docs/source/generated/
 /h3ronpy/docs/source/_build/
 /h3ronpy/dist
+# pixi environments
+.pixi/*
+!.pixi/config.toml

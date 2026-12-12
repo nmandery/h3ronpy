@@ -1,0 +1,64 @@
+[workspace]
+channels = ['conda-forge']
+name = "h3ronpy"
+platforms = ['linux-64']
+version = "0.1.0"
+preview = ["pixi-build"]
+
+[tasks]
+
+[dependencies]
+h3ronpy = { path = "h3ronpy" }
+
+[feature.pandas.dependencies]
+geopandas = ">=1"
+pyarrow = ">=24"
+
+[feature.polars.dependencies]
+polars = ">=1"
+
+[feature.tests-arrow.dependencies]
+rasterio = ">=1.4"
+shapely = ">=2.0"
+h3-py = ">=4"
+
+[feature.tests.dependencies]
+pytest = ">=6"
+pytest-benchmark = "*"
+pyarrow = ">=24"
+
+[feature.tests.tasks]
+tests = { cmd = "pytest", cwd = ".", default-feature = "default" }
+
+[feature.py312.dependencies]
+python = "3.12.*"
+
+[feature.py314.dependencies]
+python-gil = "3.14.*"
+
+# [feature.py314t.dependencies]
+# python-freethreading = "3.14.*"
+
+[feature.py315.dependencies]
+python-gil = "3.15.*"
+
+# [feature.py315t.dependencies]
+# python-freethreading = "3.15.*"
+
+[feature.dev.dependencies]
+ipython = "*"
+black = "*"
+pdbpp = "*"
+pyinstrument = "*"
+
+[environments]
+default = { features = [
+  "py314",
+  "tests",
+  "tests-arrow",
+  "polars",
+  "pandas",
+  "dev",
+] }
+ci-py312 = { features = ["py312", "tests", "tests-arrow", "polars", "pandas"] }
+# ci-py315t = { features = ["py315t", "tests", "tests-arrow", "polars", "pandas"] }
