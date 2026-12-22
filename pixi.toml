@@ -20,7 +20,7 @@ polars = ">=1"
 [feature.arrow.dependencies]
 rasterio = ">=1.4"
 shapely = ">=2.0"
-# h3-py = ">=4"
+h3-py = ">=4"
 
 [feature.tests.dependencies]
 pytest = ">=6"
