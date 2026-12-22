@@ -53,7 +53,7 @@ pyinstrument = "*"
 
 [environments]
 default = { features = [
-  "py314",
+  "py315",
   "tests",
   "arrow",
   "polars",
@@ -61,4 +61,5 @@ default = { features = [
   "dev",
 ] }
 ci-py312 = { features = ["py312", "tests", "arrow", "polars", "pandas"] }
+ci-py314 = { features = ["py314", "tests", "arrow", "polars", "pandas"] }
 ci-py315 = { features = ["py315", "tests", "arrow", "polars", "pandas"] }
