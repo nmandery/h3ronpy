@@ -33,6 +33,7 @@ Versioning <https://semver.org/spec/v2.0.0.html>`__.
   geoarrow 0.8 and pyo3 0.28 APIs. The signatures of the Python-facing API are
   unchanged; existing user code does not need to be adjusted beyond the
   dependency bumps above.
+- Compatibility with ``polars`` version **>=2.0**
 - The WKB-producing functions (``cells_to_wkb_polygons``, ``cells_to_wkb_points``,
   ``vertexes_to_wkb_points``, ``directededges_to_wkb_linestrings``) keep
   returning ``large_binary`` arrays (i64 offsets) as in 0.22, and now raise a
