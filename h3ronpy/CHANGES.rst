@@ -12,9 +12,10 @@ Versioning <https://semver.org/spec/v2.0.0.html>`__.
 0.23.0 - unreleased
 -------------------
 
-- **Breaking**: The minimum supported Python version is now **3.12**. The
-  wheels are built against the ``abi3`` stable ABI for Python 3.12 and will
-  no longer install on Python 3.9 - 3.11. Python 3.13 and 3.14 are supported.
+- **Breaking**: The minimum supported Python version is now **3.12**. The wheels
+  are built against the ``abi3`` stable ABI for Python 3.12 and will no longer
+  install on Python 3.9 - 3.11. Python 3.13 - 3.15 (except freethreading builds)
+  are supported.
 - **Breaking**: ``numpy`` is now required in version **>=2.0**. The extension
   is built against the numpy 2 ABI via the Rust ``numpy`` 0.28 crate. numpy 1.x
   is no longer supported.
