@@ -18,7 +18,6 @@ env_logger = "^0.11"
 geo-types = { workspace = true }
 geo = { workspace = true }
 h3arrow = { path = "../crates/h3arrow", features = ["geoarrow", "rayon"] }
-hashbrown = "0.14"
 itertools = "0.13"
 ndarray = { version = "0.17", features = ["rayon"] }
 numpy = "0.30"
