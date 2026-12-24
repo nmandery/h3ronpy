@@ -8,9 +8,9 @@ geo = "0.33"
 geo-types = "0.7"
 h3o = { version = "0.10" }
 rayon = "^1"
-arrow = { version = "58" }
-geoarrow-array = { version = "0.8" }
-geoarrow = { version = "0.8" }
+arrow = { version = "60" }
+geoarrow-array = { version = "0.10" }
+geoarrow = { version = "0.10" }
 
 [profile.release]
 lto = "thin"

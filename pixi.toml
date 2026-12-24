@@ -17,7 +17,7 @@ pyarrow = ">=24"
 [feature.polars.dependencies]
 polars = ">=1"
 
-[feature.tests-arrow.dependencies]
+[feature.arrow.dependencies]
 rasterio = ">=1.4"
 shapely = ">=2.0"
 h3-py = ">=4"
@@ -50,15 +50,20 @@ ipython = "*"
 black = "*"
 pdbpp = "*"
 pyinstrument = "*"
+rust = "*"
+
+[feature.dev.tasks]
+lint-rust = { cmd = "cargo clippy --all-targets --all-features -- -D warnings", cwd = ".", default-environment = "default" }
 
 [environments]
 default = { features = [
-  "py314",
+  "py315",
   "tests",
-  "tests-arrow",
+  "arrow",
   "polars",
   "pandas",
   "dev",
 ] }
-ci-py312 = { features = ["py312", "tests", "tests-arrow", "polars", "pandas"] }
-# ci-py315t = { features = ["py315t", "tests", "tests-arrow", "polars", "pandas"] }
+ci-py312 = { features = ["py312", "tests", "arrow", "polars", "pandas"] }
+ci-py314 = { features = ["py314", "tests", "arrow", "polars", "pandas"] }
+ci-py315 = { features = ["py315", "tests", "arrow", "polars", "pandas"] }
