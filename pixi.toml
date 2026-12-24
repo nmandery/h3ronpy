@@ -50,6 +50,10 @@ ipython = "*"
 black = "*"
 pdbpp = "*"
 pyinstrument = "*"
+rust = "*"
+
+[feature.dev.tasks]
+lint-rust = { cmd = "cargo clippy --all-targets --all-features -- -D warnings", cwd = ".", default-environment = "default" }
 
 [environments]
 default = { features = [
