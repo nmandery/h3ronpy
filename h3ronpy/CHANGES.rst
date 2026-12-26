@@ -9,7 +9,7 @@ adheres to `Semantic
 Versioning <https://semver.org/spec/v2.0.0.html>`__.
 
 
-0.23.0 - 2026-12-23
+0.23.0 - 2026-12-27
 -------------------
 
 - **Breaking**: The minimum supported Python version is now **3.12**. The wheels
