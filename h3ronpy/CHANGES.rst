@@ -30,7 +30,7 @@ Versioning <https://semver.org/spec/v2.0.0.html>`__.
   -> 0.10, ``pyo3`` 0.22 -> 0.30, ``pyo3-arrow`` 0.5.1 -> 0.21, ``ndarray`` 0.16
   -> 0.17, ``numpy`` (Rust) 0.22 -> 0.30.
 - Internal: migrate the ``h3arrow`` crate and the Python bindings to the new
-  geoarrow 0.8 and pyo3 0.28 APIs. The signatures of the Python-facing API are
+  geoarrow 0.10 and pyo3 0.30 APIs. The signatures of the Python-facing API are
   unchanged; existing user code does not need to be adjusted beyond the
   dependency bumps above.
 - Compatibility with ``polars`` version **>=2.0**
