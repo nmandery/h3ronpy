@@ -46,7 +46,7 @@ def test_grid_disk_distances():
     assert pa.field(disks["k"].type).type == pa.large_list(pa.uint32())
 
     centers = pl.DataFrame(grid_disk_distances(h3indexes, 2, flatten=True)).filter(
-        pl.col("cell").is_in(pl.Series(h3indexes))
+        pl.col("cell").is_in(pl.Series(h3indexes).implode())
     )
     assert len(centers) == len(h3indexes)
     assert len(centers["k"].unique()) == 1
@@ -72,7 +72,7 @@ def test_grid_ring_distances():
     assert pa.field(disks["k"].type).type == pa.large_list(pa.uint32())
 
     centers = pl.DataFrame(grid_ring_distances(h3indexes, 1, 2, flatten=True)).filter(
-        pl.col("cell").is_in(pl.Series(h3indexes))
+        pl.col("cell").is_in(pl.Series(h3indexes).implode())
     )
     assert len(centers) == 0
 
